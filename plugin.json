@@ -1,0 +1,199 @@
+{
+  "Id": "c9a4e17b-5d23-4f88-a612-8b3f19e4d20c",
+  "TriggerKeywords": [
+    "1p"
+  ],
+  "Commands": [
+    {
+      "Command": "login",
+      "Aliases": ["l", "logins"],
+      "Description": "i18n:cmd_login_desc"
+    },
+    {
+      "Command": "otp",
+      "Aliases": ["2fa", "totp", "code"],
+      "Description": "i18n:cmd_otp_desc"
+    },
+    {
+      "Command": "card",
+      "Aliases": ["c", "bank"],
+      "Description": "i18n:cmd_card_desc"
+    },
+    {
+      "Command": "note",
+      "Aliases": ["n", "notes", "doc"],
+      "Description": "i18n:cmd_note_desc"
+    },
+    {
+      "Command": "ssh",
+      "Aliases": ["key", "api", "dev"],
+      "Description": "i18n:cmd_ssh_desc"
+    },
+    {
+      "Command": "gen",
+      "Aliases": ["g", "pass", "pw"],
+      "Description": "i18n:cmd_gen_desc"
+    },
+    {
+      "Command": "sync",
+      "Aliases": ["r", "refresh", "unlock"],
+      "Description": "i18n:cmd_sync_desc"
+    },
+    {
+      "Command": "lock",
+      "Aliases": ["clear"],
+      "Description": "i18n:cmd_lock_desc"
+    }
+  ],
+  "Name": "i18n:plugin_name",
+  "Description": "i18n:plugin_description",
+  "Author": "Autumn-Whisper",
+  "Version": "0.1.0",
+  "MinWoxVersion": "2.4.8",
+  "Runtime": "nodejs",
+  "Website": "https://github.com/Autumn-Whisper/Wox.Plugin.1Password",
+  "Entry": "index.js",
+  "Icon": "relative:images/app.png",
+  "SupportedOS": [
+    "darwin",
+    "windows",
+    "linux"
+  ],
+  "SettingDefinitions": [
+    {
+      "Type": "select",
+      "Value": {
+        "Key": "defaultLoginAction",
+        "Label": "i18n:setting_default_login_action_label",
+        "Suffix": "",
+        "DefaultValue": "copy_password",
+        "Tooltip": "i18n:setting_default_login_action_tooltip",
+        "Options": [
+          {
+            "Label": "i18n:setting_action_copy_password",
+            "Value": "copy_password"
+          },
+          {
+            "Label": "i18n:setting_action_open_in_app",
+            "Value": "open_in_app"
+          },
+          {
+            "Label": "i18n:setting_action_open_and_copy",
+            "Value": "open_and_copy"
+          }
+        ],
+        "Validators": []
+      },
+      "DisabledInPlatforms": [],
+      "IsPlatformSpecific": false
+    },
+    {
+      "Type": "checkbox",
+      "Value": {
+        "Key": "autoUnlock",
+        "Label": "i18n:setting_auto_unlock_label",
+        "DefaultValue": "false",
+        "Tooltip": "i18n:setting_auto_unlock_tooltip"
+      },
+      "DisabledInPlatforms": [],
+      "IsPlatformSpecific": false
+    },
+    {
+      "Type": "checkbox",
+      "Value": {
+        "Key": "concealClipboard",
+        "Label": "i18n:setting_conceal_clipboard_label",
+        "DefaultValue": "true",
+        "Tooltip": "i18n:setting_conceal_clipboard_tooltip"
+      },
+      "DisabledInPlatforms": ["windows", "linux"],
+      "IsPlatformSpecific": false
+    },
+    {
+      "Type": "textbox",
+      "Value": {
+        "Key": "clearClipboardSeconds",
+        "Label": "i18n:setting_clear_clipboard_label",
+        "Suffix": "s",
+        "DefaultValue": "30",
+        "Tooltip": "i18n:setting_clear_clipboard_tooltip",
+        "MaxLines": 1,
+        "Validators": []
+      },
+      "DisabledInPlatforms": [],
+      "IsPlatformSpecific": false
+    },
+    {
+      "Type": "textbox",
+      "Value": {
+        "Key": "cacheTtlMinutes",
+        "Label": "i18n:setting_cache_ttl_label",
+        "Suffix": "min",
+        "DefaultValue": "30",
+        "Tooltip": "i18n:setting_cache_ttl_tooltip",
+        "MaxLines": 1,
+        "Validators": []
+      },
+      "DisabledInPlatforms": [],
+      "IsPlatformSpecific": false
+    },
+    {
+      "Type": "textbox",
+      "Value": {
+        "Key": "account",
+        "Label": "i18n:setting_account_label",
+        "Suffix": "",
+        "DefaultValue": "",
+        "Tooltip": "i18n:setting_account_tooltip",
+        "MaxLines": 1,
+        "Validators": []
+      },
+      "DisabledInPlatforms": [],
+      "IsPlatformSpecific": false
+    },
+    {
+      "Type": "textbox",
+      "Value": {
+        "Key": "opExecutablePath",
+        "Label": "i18n:setting_op_path_label",
+        "Suffix": "",
+        "DefaultValue": "",
+        "Tooltip": "i18n:setting_op_path_tooltip",
+        "MaxLines": 1,
+        "Validators": []
+      },
+      "DisabledInPlatforms": [],
+      "IsPlatformSpecific": true
+    }
+  ],
+  "I18n": {
+    "en_US": {
+      "plugin_name": "1Password",
+      "plugin_description": "Search 1Password vaults and securely copy passwords, usernames, and 2FA codes via 1Password CLI"
+    },
+    "zh_CN": {
+      "plugin_name": "1Password",
+      "plugin_description": "搜索 1Password 保险库，通过官方 CLI 安全复制密码、用户名与 2FA 验证码"
+    },
+    "ja_JP": {
+      "plugin_name": "1Password",
+      "plugin_description": "1Password の保管庫を検索し、公式 CLI 経由でパスワード・ユーザー名・2FA コードを安全にコピー"
+    },
+    "ko_KR": {
+      "plugin_name": "1Password",
+      "plugin_description": "1Password 보관함을 검색하고 공식 CLI로 비밀번호, 사용자 이름 및 2FA 코드를 안전하게 복사"
+    },
+    "ru_RU": {
+      "plugin_name": "1Password",
+      "plugin_description": "Поиск по сейфам 1Password и безопасное копирование паролей, логинов и 2FA-кодов через 1Password CLI"
+    },
+    "pt_BR": {
+      "plugin_name": "1Password",
+      "plugin_description": "Pesquise cofres do 1Password e copie senhas, usuários e códigos 2FA com segurança via 1Password CLI"
+    },
+    "es_ES": {
+      "plugin_name": "1Password",
+      "plugin_description": "Busca en bóvedas de 1Password y copia contraseñas, usuarios y códigos 2FA de forma segura con 1Password CLI"
+    }
+  }
+}
